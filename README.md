@@ -94,6 +94,7 @@ Hello there. I'm full stack developer, focus on JavaScript, Go lang.
 
 <div align="center">
 
+<a href="https://www.credly.com/badges/bffcc322-d1ee-4478-b196-387c38b0c89a" title="ICA: Istio Certified Associate"><img src="https://images.credly.com/size/100x100/images/d7d4ddc8-7df8-4c03-9343-507b51e0ef99/image.png" alt="ICA: Istio Certified Associate" width="100" height="100"></a>
 <a href="https://www.credly.com/badges/da5f86e5-e280-4de0-bf4b-2ea8fd6780df" title="CAPA: Certified Argo Project Associate"><img src="https://images.credly.com/size/100x100/images/12624f9e-6b4a-43f0-b7a2-afb2c6cf8059/image.png" alt="CAPA: Certified Argo Project Associate" width="100" height="100"></a>
 <a href="https://www.credly.com/badges/f46700a9-d566-4a76-87c9-8f0046a209f1" title="CCA: Cilium Certified Associate"><img src="https://images.credly.com/size/100x100/images/729367b3-0344-4b00-a6da-53e1807f808a/image.png" alt="CCA: Cilium Certified Associate" width="100" height="100"></a>
 <a href="https://www.credly.com/badges/c22e0194-a956-4e4c-8b2e-a626c61775b2" title="KCA: Kyverno Certified Associate"><img src="https://images.credly.com/size/100x100/images/2592935a-d8fa-405d-b40a-711a75454fc2/image.png" alt="KCA: Kyverno Certified Associate" width="100" height="100"></a>
